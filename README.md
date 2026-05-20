@@ -110,7 +110,7 @@ npm run lint    # eslint
        │   broker)                                       │
        ▼                                                 │
 ┌──────────────┐  4. Direct DTLS-encrypted data   ┌──────────────┐
-│              │ ◀──────────────────────────────▶ │              │
+│              │ ◀──────────────────────────────▶│              │
 │ Sender data  │     channel — files flow here    │ Receiver tab │
 │   channel    │     and never leave the tabs     │              │
 └──────────────┘                                  └──────────────┘
